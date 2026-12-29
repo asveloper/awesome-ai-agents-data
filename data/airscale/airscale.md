@@ -1,7 +1,8 @@
 ## Details
 
 - Runs on: Web app, REST API, remote MCP server
-- Maker: Airscale
+- Maker: Airscale SAS (France)
+- Sourcing: lists can be built from LinkedIn Sales Navigator searches
 
 ## Pricing
 
