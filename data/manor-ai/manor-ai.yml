@@ -1,0 +1,22 @@
+name: "Manor AI"
+description: "Manor AI builds AI agent workspaces for businesses; you can try it in the cloud or run it locally with Docker Compose."
+source_url: "https://github.com/manor-os/manor-ai"
+category: "Workflow & Operations Agents"
+tags:
+  - "ai-powered"
+  - "multi-agent"
+  - "self-hosted"
+featured: false
+markdown: |-
+  ## Details
+
+  Manor AI builds AI agent workspaces for businesses. Agents work on the team's documents, tasks and tools, and a person approves before an agent acts on an outside system.
+
+  ## Deployment
+
+  Try it in the cloud, or run it locally with Docker Compose.
+
+  ## Links
+
+  - Repository: <https://github.com/manor-os/manor-ai>
+updated_at: "2026-12-30 04:20"
